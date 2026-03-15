@@ -1,0 +1,5 @@
+segment_name,customers,avg_balance,avg_purchases,avg_cash_adv,avg_credit_lim,avg_util_ratio,avg_pay_ratio,% of base,revenue_proxy,risk_flag
+💎 High-Value Transactors,564,3996.29,7930.77,224.88,10080.16,0.38,12.28,11.3,118.96,🟡 Medium
+💵 Cash Advance Users,1951,4353.87,1863.52,1434.11,7697.23,0.6,12.55,39.0,27.95,🟡 Medium
+📦 Instalment Shoppers,1514,1366.93,4410.62,221.69,6143.48,0.23,12.24,30.3,66.16,🟢 Low
+😴 Dormant Accounts,971,204.95,263.15,122.83,5041.94,0.05,9.89,19.4,3.95,🟢 Low
